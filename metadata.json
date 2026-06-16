@@ -1,0 +1,6 @@
+{
+  "name": "Interior Roast",
+  "description": "Humorously roast your room decor using AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
